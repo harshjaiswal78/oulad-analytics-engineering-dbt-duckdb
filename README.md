@@ -21,3 +21,4 @@ For full documentation, open:
 
 - [`oulad_tableau_dbt/docs/PROJECT_DOCUMENTATION.md`](./oulad_tableau_dbt/docs/PROJECT_DOCUMENTATION.md)
 # oulad-analytics-engineering-dbt-duckdb
+# oulad-analytics-engineering-dbt-duckdb
