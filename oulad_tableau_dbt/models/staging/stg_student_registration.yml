@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_student_registration
+    description: Registration and unregistration timing.
+    columns:
+      - name: id_student
+        tests: [not_null]
+      - name: date_registration
+        description: Nullable for a small subset of source rows.

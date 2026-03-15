@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: stg_student_info
+    description: Student demographics and final module result.
+    columns:
+      - name: id_student
+        tests: [not_null]
+      - name: gender
+        tests:
+          - accepted_values:
+              values: ['M', 'F']
+      - name: disability
+        tests:
+          - accepted_values:
+              values: ['Y', 'N']
+      - name: final_result
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Pass', 'Fail', 'Withdrawn', 'Distinction']

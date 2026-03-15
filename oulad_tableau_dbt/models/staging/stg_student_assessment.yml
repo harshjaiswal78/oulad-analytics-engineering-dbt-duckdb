@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: stg_student_assessment
+    description: Student-level assessment submissions and scores.
+    columns:
+      - name: id_assessment
+        tests: [not_null]
+      - name: id_student
+        tests: [not_null]
+      - name: score
+        description: Score can be null for non-submissions and missing final exam records in source data.

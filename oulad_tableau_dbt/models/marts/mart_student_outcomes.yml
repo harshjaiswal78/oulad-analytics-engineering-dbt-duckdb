@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: mart_student_outcomes
+    description: Tableau-ready student-level mart for analyzing outcomes versus engagement. Grain is one row per student per module presentation.
+    columns:
+      - name: student_module_key
+        tests: [not_null, unique]
+      - name: code_module
+        tests: [not_null]
+      - name: code_presentation
+        tests: [not_null]
+      - name: presentation_year
+        tests: [not_null]
+      - name: presentation_cycle
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['B', 'J']
+      - name: final_result
+        tests: [not_null]
+      - name: total_clicks
+        tests: [not_null]
+      - name: engagement_band
+        tests:
+          - accepted_values:
+              values: ['Low Engagement', 'Medium Engagement', 'High Engagement']
+      - name: score_band
+        tests:
+          - accepted_values:
+              values: ['No Assessments', 'Low Score', 'Mid Score', 'High Score']

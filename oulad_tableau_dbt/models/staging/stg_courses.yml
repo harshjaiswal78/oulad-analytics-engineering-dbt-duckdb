@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: stg_courses
+    description: Module-presentation combinations and duration.
+    columns:
+      - name: code_module
+        tests: [not_null]
+      - name: code_presentation
+        tests: [not_null]
+      - name: presentation_year
+        tests: [not_null]
+      - name: presentation_cycle
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['B', 'J']
+      - name: module_presentation_length
+        tests: [not_null]

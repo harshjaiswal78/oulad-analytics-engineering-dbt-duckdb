@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: stg_student_vle
+    description: Student interactions with VLE materials by day.
+    columns:
+      - name: id_student
+        tests: [not_null]
+      - name: id_site
+        tests: [not_null]
+      - name: sum_click
+        tests: [not_null]

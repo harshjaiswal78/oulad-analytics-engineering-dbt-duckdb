@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_assessments
+    description: Assessment metadata by module presentation.
+    columns:
+      - name: id_assessment
+        tests: [not_null]
+      - name: assessment_type
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['TMA', 'CMA', 'Exam']
+      - name: weight
+        tests: [not_null]

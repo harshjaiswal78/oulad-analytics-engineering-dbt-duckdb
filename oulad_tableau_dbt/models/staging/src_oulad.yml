@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: courses
+      - name: assessments
+      - name: student_assessment
+      - name: student_info
+      - name: student_registration
+      - name: student_vle
+      - name: vle

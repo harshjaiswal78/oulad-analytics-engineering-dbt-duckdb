@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: int_student_vle_activity
+    description: Student-level VLE engagement metrics per module presentation. Grain is one row per student per module presentation.
+    columns:
+      - name: student_presentation_key
+        tests: [not_null, unique]
+      - name: id_student
+        tests: [not_null]
+      - name: total_clicks
+        tests: [not_null]

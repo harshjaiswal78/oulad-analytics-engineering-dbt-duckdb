@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_vle
+    description: VLE content metadata by site.
+    columns:
+      - name: id_site
+        tests: [not_null]
+      - name: activity_type
+        tests: [not_null]

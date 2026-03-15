@@ -1,0 +1,15 @@
+version: 2
+
+exposures:
+  - name: tableau_student_success_dashboard
+    label: Tableau Student Success Dashboard
+    type: dashboard
+    maturity: high
+    url: https://tableau.local/student-success
+    description: Dashboard tracking student outcomes, engagement, and pass/withdrawal patterns by module and presentation cycle.
+    depends_on:
+      - ref('mart_student_outcomes')
+      - ref('mart_module_presentation_summary')
+    owner:
+      name: Data Team
+      email: data@example.com

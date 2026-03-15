@@ -1,0 +1,8 @@
+oulad_tableau_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: /Users/harshjaiswal/Documents/New project/oulad_tableau_dbt/oulad.duckdb
+      threads: 4
+      schema: analytics

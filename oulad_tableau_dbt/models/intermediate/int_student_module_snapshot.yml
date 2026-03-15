@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: int_student_module_snapshot
+    description: Wide student-module snapshot combining demographics, assessments, and VLE engagement.
+    columns:
+      - name: student_module_key
+        tests: [not_null, unique]
+      - name: final_result
+        tests: [not_null]
+      - name: total_clicks
+        tests: [not_null]

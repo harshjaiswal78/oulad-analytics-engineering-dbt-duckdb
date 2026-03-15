@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: int_student_assessment_performance
+    description: Student submissions enriched with assessment definitions. Grain is one row per student per assessment within a module presentation.
+    columns:
+      - name: assessment_result_key
+        tests: [not_null, unique]
+      - name: id_assessment
+        tests: [not_null]
+      - name: id_student
+        tests: [not_null]
+      - name: score
+        description: Nullable when assessment submission is absent in the source system.
